@@ -1,35 +1,44 @@
-# Java User Group Hamburg: Kickass Enterprise Java LLM Inference 
-
+# github.com/AdamBien/airhacks
+airhacks
 ========
 
-See you at upcoming [LLM / GenAI Java Bootstrap, December, 19th, 2024](https://airhacks.live) online workshop! A few seats are available.
+https://airhacks.live communication repository
 
-Airhacks Discord Server: https://discord.gg/airhacks
+Use: `https://github.com/AdamBien/airhacks.git` for initial creation and `git pull` to update the local repository.
 
-Airhacks Meetup: https://www.meetup.com/airhacks
+See you at upcoming https://airhacks.live events! 
 
-Adam Bien / Airhacks links: https://airhacks.industries
+in-person workshops at Munich Airport: https://airhacks.university
+
+adam bien / airhacks links: https://airhacks.industries
+
+airhacks on eventbrite: https://airhacks.eventbrite.com
+
+airhacks on meetup: https://www.meetup.com/airhacks
 
 # links & resources
 
-The llama3.java example is available from: https://github.com/mukel/llama3.java
+https://bce.design - Boundary Control Entity design pattern for maintainable software architecture
 
-jlama: https://github.com/tjake/Jlama
+https://airails.dev - Guidelines (skills, agents and guardrails) for Agentic development
 
-langchain4j: https://github.com/langchain4j/langchain4j
+https://sbce.space - Spec-driven Boundary-Control-Entity development where the spec lives in code, not markdown
 
-jvector: https://github.com/jbellis/jvector
+https://github.com/AdamBien/zsmith - Zero-dependency LLM agent implement with Java 25+
 
-Vector API: https://openjdk.org/jeps/489
+https://github.com/AdamBien/lightmetal - Zero-dependency local LLM inference with Java 25+
 
-Project Valhalla: Value Types, Nullability and Float16: https://airhacks.fm/#episode_303
+https://github.com/AdamBien/jmarkdoc - Zero-dependency Java tool for generating documentation from Markdown files in source code
+repositories
 
-A Better JNI: Project Panama: https://airhacks.fm/#episode_286
+https://github.com/AdamBien/zb - Zero-dependency Java 25 project builder
 
-Project Babylon: https://airhacks.fm/#episode_277
+https://github.com/AdamBien/zunit - Zero-dependency Java 25 zunit
 
-From Java VMs and GPU Acceleration to Motorcycle Electronics: https://airhacks.fm/#episode_321
+https://github.com/AdamBien/z - Zero-dependency Java 25 project catalog
 
-LLama2.java: LLM integration with A 100% Pure Java file: https://airhacks.fm/#episode_294
+https://github.com/AdamBien/quarkus-microprofile - Java backend quickstarter. Works best with LLMs
 
-TornadoVM, Paravox.ai: Java, AI, LLMs and Hardware Acceleration: https://airhacks.fm/#episode_282
+https://airhacks.live - Live virtual workshops with Adam Bien for Java and cloud development training
+
+https://airhacks.university - One-day in-person workshop at Munich Airport on architect-grade Java development with LLMs
